@@ -1,12 +1,3 @@
-<!--
-  CONFIGURE BEFORE PUBLISHING (find & replace):
-    YOUR_LINKEDIN_SLUG      -> the part after linkedin.com/in/
-    YOUR_LEETCODE_USERNAME  -> your LeetCode username (or delete the LeetCode section)
-    YOUR_PORTFOLIO_URL      -> your website (or delete the Portfolio badge)
-    REPO_NAME / YOUR_DEMO_LINK -> real URLs, or delete that link line
-  GitHub username is already set: allacheruvuvenkatarakesh-cpu
--->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:7C3AED&height=170&section=header&text=Venkata%20Rakesh%20Allacheruvu&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Engineer-in-the-making&descAlignY=60&descSize=16" alt="Header" width="100%" />
@@ -154,6 +145,16 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 ---
 
+## LeetCode
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/v_rakesh_26?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="90%" />
+
+</div>
+
+---
+
 ## Experience & Achievements
 
 - **Corizo**: internship (2025)
@@ -174,6 +175,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 <p>
   <a href="https://github.com/allacheruvuvenkatarakesh-cpu"><img src="https://img.shields.io/badge/GitHub-0A192F?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/v_rakesh_26/"><img src="https://img.shields.io/badge/LeetCode-0A192F?style=for-the-badge&logo=leetcode&logoColor=A78BFA" alt="LeetCode" /></a>
   <a href="mailto:allacheruvuvenkatarakesh@gmail.com"><img src="https://img.shields.io/badge/Email-0A192F?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" /></a>
 </p>
 
