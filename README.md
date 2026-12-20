@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:7C3AED&height=170&section=header&text=Venkata%20Rakesh%20Allacheruvu&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Engineer-in-the-making&descAlignY=60&descSize=16" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,100:7C3AED&height=170&section=header&text=Venkata%20Rakesh%20Allacheruvu&fontColor=FFFFFF&fontSize=34&fontAlignY=38&desc=Full%20Stack%20Developer%20and%20AI%20ML%20Enthusiast&descAlignY=60&descSize=16" alt="Header" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+full+stack+products+end+to+end;Exploring+Generative+AI+%26+RAG;Learning+system+design+%26+DevOps" alt="Typing SVG" />
 
@@ -156,7 +156,7 @@ I enjoy turning ideas into practical products using modern web technologies and 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Experience%20%26%20Achievements&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Experience &amp; Achievements" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,60:3B1D7A,100:7C3AED&height=46&section=header&text=Experience%20and%20Achievements&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Experience and Achievements" width="100%" />
 
 - **Corizo**: internship (2025)
 - **Trivexa Technology Private Limited**: internship (2026)
